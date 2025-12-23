@@ -1,36 +1,145 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio Lucie Thiébault
 
-## Getting Started
+Portfolio professionnel de Lucie Thiébault - Photographe, Vidéaste et Community Manager
 
-First, run the development server:
+## 🚀 Technologies
+
+- **Frontend**: Next.js 15 (App Router), TypeScript, TailwindCSS
+- **Animations**: Framer Motion
+- **CMS**: Sanity.io
+- **Formulaire**: React Hook Form + Zod
+- **Email**: Resend
+- **Galeries**: PhotoSwipe
+- **Hébergement**: Vercel
+
+## 📁 Structure du Projet
+
+```
+portfolio-lucie/
+├── app/                      # Pages Next.js (App Router)
+│   ├── page.tsx             # Page Accueil
+│   ├── services/            # Page Services
+│   ├── projets/             # Page Projets
+│   ├── contact/             # Page Contact
+│   ├── api/contact/         # API envoi email
+│   └── studio/              # Sanity Studio
+├── components/
+│   ├── layout/              # Header, Footer
+│   ├── home/                # Hero, About, Process
+│   ├── projets/             # Galeries, Témoignages
+│   ├── contact/             # Formulaire
+│   └── ui/                  # Boutons, Marquee
+├── lib/
+│   ├── sanity/              # Configuration Sanity
+│   └── validations/         # Schémas Zod
+└── public/
+    └── images/
+        └── mockups/         # Images mockups téléphone
+```
+
+## 🛠️ Installation
+
+### 1. Installer les dépendances
+
+```bash
+npm install
+```
+
+### 2. Configuration des variables d'environnement
+
+Créer un fichier `.env.local` :
+
+```env
+# Sanity
+NEXT_PUBLIC_SANITY_PROJECT_ID=your_project_id
+NEXT_PUBLIC_SANITY_DATASET=production
+NEXT_PUBLIC_SANITY_API_VERSION=2024-01-01
+SANITY_API_TOKEN=your_token
+
+# Email (Resend)
+RESEND_API_KEY=your_resend_api_key
+CONTACT_EMAIL=lucie.thiebault@outlook.fr
+```
+
+### 3. Lancer le projet
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Site accessible sur [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Sanity Studio accessible sur [http://localhost:3000/studio](http://localhost:3000/studio)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📸 Assets à Ajouter
 
-## Learn More
+Remplacer les placeholders dans `public/images/` :
 
-To learn more about Next.js, take a look at the following resources:
+### Images principales
+- `logo-ie.svg` - Logo "ie" stylisé
+- `logo-circle.svg` - Logo circulaire
+- `portrait-lucie.jpg` - Photo portrait
+- `workflow-schema.png` - Schéma process 5 étapes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Mockups téléphone
+- `mockups/mockup-feed-acf.png`
+- `mockups/mockup-feed-pro.png`
+- `mockups/mockup-feed-bde.png`
+- `mockups/mockup-video-mitch.png`
+- `mockups/mockup-video-parcelle.png`
+- `mockups/mockup-video-acf.png`
+- `mockups/mockup-result-tiktok.png`
+- `mockups/mockup-result-insta.png`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎨 Gestion du Contenu (CMS)
 
-## Deploy on Vercel
+Lucie peut gérer le contenu via Sanity Studio (`/studio`) :
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Projets (ajouter/modifier/supprimer)
+- Services (modifier descriptions)
+- Témoignages (ajouter avis clients)
+- Section À Propos (modifier bio, compétences)
+- Informations de contact
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚀 Déploiement sur Vercel
+
+1. Pousser sur GitHub
+2. Importer sur [vercel.com](https://vercel.com)
+3. Ajouter les variables d'environnement
+4. Déployer !
+
+## 📧 Configuration Email (Resend)
+
+1. Créer compte sur [resend.com](https://resend.com)
+2. Obtenir clé API
+3. Ajouter dans `.env.local`
+
+## 📚 Scripts
+
+```bash
+npm run dev          # Développement
+npm run build        # Build production
+npm run start        # Lancer production
+npm run lint         # Linter
+```
+
+## 🎨 Palette de Couleurs
+
+```css
+Violet:      #6B4C9A
+Jaune/Vert:  #D4E5A8
+Gris foncé:  #2C2C2C
+Gris clair:  #F5F5F5
+```
+
+## 📄 Pages
+
+- `/` - Accueil
+- `/services` - Services
+- `/projets` - Projets + Témoignages
+- `/contact` - Contact
+- `/studio` - CMS Sanity
+
+---
+
+© 2025 Lucie Thiébault - Tous droits réservés
